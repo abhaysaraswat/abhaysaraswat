@@ -3,13 +3,13 @@
 🚀 **AI Systems Engineer | FastAPI Backend Developer | Multi-Model Agent Builder**
 
 I'm passionate about building **AI-powered systems** that merge backend engineering, real-time intelligence, and product design.  
-Currently crafting AI ecosystems like **Aura**, **AI Document Generator**, and **Palcode Vendor Copilot** — blending **LLMs**, **vector databases**, and **autonomous agents** into production-ready tools.
+Currently crafting AI ecosystems like **Aura**, **AI Document Generator**, and **EMB AI**  blending **LLMs**, **vector databases**, and **autonomous agents** into production-ready tools.
 
 ---
 
 ## 🧠 What I Build
 
-- 🤖 **AI Chat Systems:** Multi-model chatbots with Claude, Gemini, and GPT — streaming, TTS, PDF & image intelligence  
+- 🤖 **AI Chat Systems:** Multi-model chatbots with Claude, Gemini, and GPT  streaming, TTS, PDF & image intelligence  
 - 📄 **Document Generation Agents:** BRD, PRD, JD, and Resume creators with step-based conversational flow  
 - 🧩 **RAG Pipelines:** Supabase pgvector-based document embeddings and real-time knowledge retrieval  
 - 🧭 **AI-Driven Workflows:** Custom LangGraph & CrewAI agent orchestration for automation and reasoning  
@@ -32,7 +32,7 @@ Currently crafting AI ecosystems like **Aura**, **AI Document Generator**, and *
 ## 🧩 Featured Projects
 
 ### 🪄 [Aura Chatbot](https://auraworks.ai)
-Multi-model conversational platform built on FastAPI + React — supports Claude, GPT, and Gemini with:
+Multi-model conversational platform built on FastAPI + React  supports Claude, GPT, and Gemini with:
 - 🔄 Real-time streaming
 - 🧠 Custom system prompts
 - 📁 PDF/Image/Voice input
@@ -80,6 +80,6 @@ AI-driven procurement & vendor intelligence tool integrating **Apollo API**, **S
 
 ---
 
-> 🧩 *“Building the bridge between AI agents and human workflows — one API at a time.”*
+> 🧩 *“Building the bridge between AI agents and human workflows  one API at a time.”*
 
 ---
